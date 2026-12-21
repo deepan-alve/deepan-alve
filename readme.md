@@ -21,3 +21,10 @@
   <a href="https://resume.deepanalve.dev">Resume</a> &nbsp;·&nbsp;
   <a href="mailto:contact@deepanalve.dev">contact@deepanalve.dev</a>
 </p>
+
+<p align="center">
+  Tools I made: &nbsp;
+  <a href="https://ghostshot.deepanalve.dev">GhostShot</a> (GNOME screenshots in one drag) &nbsp;·&nbsp;
+  <a href="https://postsound.deepanalve.dev">Postsound</a> (Instagram photo music on PC) &nbsp;·&nbsp;
+  <a href="https://write.deepanalve.dev">Handwriting</a>
+</p>
