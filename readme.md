@@ -22,11 +22,11 @@ I've worked at four companies so far. I also run cybersecurity at the Edita Codi
 
 ### What I'm building
 
-<p align="center"><a href="https://sandboxlabs.app"><img src="assets/big-sandboxlabs.webp" width="405" align="top" alt="SandboxLabs. Network labs in the browser. Every router is a real VM. Go, gRPC, QEMU, OVN, Kubernetes."></a><a href="https://www.reelm.video"><img src="assets/big-reelm.webp" width="405" align="top" alt="Reelm. Video hosting that never charges for bandwidth. TypeScript, Workers, R2, FFmpeg."></a></p>
+<p align="center"><a href="https://www.sandboxlabs.app/"><img src="assets/big-sandboxlabs.webp" width="405" align="top" alt="SandboxLabs. Network labs in the browser. Every router is a real VM. Go, gRPC, QEMU, OVN, Kubernetes."></a><a href="https://reelm.video/"><img src="assets/big-reelm.webp" width="405" align="top" alt="Reelm. Video hosting that never charges for bandwidth. TypeScript, Workers, R2, FFmpeg."></a></p>
 
-**[SandboxLabs](https://sandboxlabs.app)** lets students build a network in the browser, then boots every router, switch and host in it as a real VM or container. I'm the main developer on the Go backend. It places each lab across servers, starts the machines over mutual-TLS gRPC and wires them together with OVN. The first production install is running.
+**[SandboxLabs](https://www.sandboxlabs.app/)** lets students build a network in the browser, then boots every router, switch and host in it as a real VM or container. I'm the main developer on the Go backend. It places each lab across servers, starts the machines over mutual-TLS gRPC and wires them together with OVN. The first production install is running.
 
-**[Reelm](https://www.reelm.video)** is my own video platform. Uploads go straight to storage, a durable queue turns them into adaptive streams, and a signed token is checked at the edge, so no video passes through a metered CDN. The [player](https://github.com/deepan-alve/reelm-player) is open source.
+**[Reelm](https://reelm.video/)** is my own video platform. Uploads go straight to storage, a durable queue turns them into adaptive streams, and a signed token is checked at the edge, so no video passes through a metered CDN. The [player](https://github.com/deepan-alve/reelm-player) is open source.
 
 ### Smaller things I made
 
