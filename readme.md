@@ -16,31 +16,40 @@
 
 ### About me
 
-I'm Deepan, a third-year computer science student at Shiv Nadar University Chennai. I work on backend and infrastructure, mostly in Go and TypeScript. Then I break things at CTFs.
+I'm Deepan. I build backend systems, then I break things at CTFs.
 
-I've worked at four companies so far. I also run cybersecurity at the Edita Coding Club, where I built the CTF platform.
+- **Studying:** third-year computer science at Shiv Nadar University Chennai
+- **Working on:** backend and infrastructure, mostly in Go and TypeScript
+- **Also:** running cybersecurity at the Edita Coding Club, where I built the CTF platform
 
 ### What I'm building
 
-<p align="center"><a href="https://www.sandboxlabs.app/"><img src="assets/big-sandboxlabs.webp" width="405" align="top" alt="SandboxLabs. Network labs in the browser. Every router is a real VM. Go, gRPC, QEMU, OVN, Kubernetes."></a><a href="https://reelm.video/"><img src="assets/big-reelm.webp" width="405" align="top" alt="Reelm. Video hosting that never charges for bandwidth. TypeScript, Workers, R2, FFmpeg."></a></p>
+<p><a href="https://www.sandboxlabs.app/"><img src="assets/main-sandboxlabs.webp" width="405" align="top" alt="SandboxLabs. Network labs in the browser, every router is a real VM."></a><a href="https://reelm.video/"><img src="assets/main-reelm.webp" width="405" align="top" alt="Reelm. Video hosting that never charges for bandwidth."></a></p>
 
-**[SandboxLabs](https://www.sandboxlabs.app/)** lets students build a network in the browser, then boots every router, switch and host in it as a real VM or container. I'm the main developer on the Go backend. It places each lab across servers, starts the machines over mutual-TLS gRPC and wires them together with OVN. The first production install is running.
+**[SandboxLabs](https://www.sandboxlabs.app/)**, main developer on the backend<br>`Go` `gRPC` `QEMU` `OVN` `Kubernetes`
 
-**[Reelm](https://reelm.video/)** is my own video platform. Uploads go straight to storage, a durable queue turns them into adaptive streams, and a signed token is checked at the edge, so no video passes through a metered CDN. The [player](https://github.com/deepan-alve/reelm-player) is open source.
+- Boots every router, switch and host in a lab as a real VM or container
+- Places each lab across servers over mutual-TLS gRPC, and wires it together with OVN
+- First production install is running
+
+**[Reelm](https://reelm.video/)**, my own video platform<br>`TypeScript` `Cloudflare Workers` `R2` `FFmpeg` `PostgreSQL`
+
+- Uploads go straight to storage, and a durable queue turns them into adaptive streams
+- A signed token is checked at the edge, so no video passes through a metered CDN
+- The [player](https://github.com/deepan-alve/reelm-player) is open source
 
 ### Smaller things I made
 
-<p align="center"><a href="https://github.com/deepan-alve/womier-l65"><img src="assets/mini-womier.webp" width="270" align="top" alt="Womier L65. Keyboard firmware, reverse-engineered."></a><a href="https://ghostshot.deepanalve.dev"><img src="assets/mini-ghostshot.webp" width="270" align="top" alt="GhostShot. Instant screenshots for GNOME on Linux."></a><a href="https://postsound.deepanalve.dev"><img src="assets/mini-postsound.webp" width="270" align="top" alt="Postsound. Plays the music on Instagram photo posts."></a><a href="https://write.deepanalve.dev"><img src="assets/mini-handwriting.webp" width="270" align="top" alt="Handwriting. Typed text in, pages of handwriting out."></a><a href="https://deepan-alve.github.io/wigglypaint-studio/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/mini-wigglypaint-still.webp"><img src="assets/mini-wigglypaint.webp" width="270" align="top" alt="WigglyPaint. Write code, get a drawing that wobbles."></picture></a><a href="https://guestbook.deepanalve.dev"><img src="assets/mini-guestbook.webp" width="270" align="top" alt="Guestbook. Get a sticker with your name, on my wall."></a></p>
+<p><a href="https://github.com/deepan-alve/womier-l65"><img src="assets/square-womier.webp" width="135" align="top" alt="Womier L65. Keyboard firmware, reverse-engineered, with full control from Linux."></a><a href="https://ghostshot.deepanalve.dev"><img src="assets/square-ghostshot.webp" width="135" align="top" alt="GhostShot. Instant screenshots for GNOME on Linux."></a><a href="https://postsound.deepanalve.dev"><img src="assets/square-postsound.webp" width="135" align="top" alt="Postsound. Plays the music on Instagram photo posts."></a><a href="https://write.deepanalve.dev"><img src="assets/square-handwriting.webp" width="135" align="top" alt="Handwriting. Typed text in, pages of handwriting out."></a><a href="https://deepan-alve.github.io/wigglypaint-studio/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/square-wigglypaint-still.webp"><img src="assets/square-wigglypaint.webp" width="135" align="top" alt="WigglyPaint. Write code, get a drawing that wobbles."></picture></a><a href="https://guestbook.deepanalve.dev"><img src="assets/square-guestbook.webp" width="135" align="top" alt="Guestbook. Get a sticker with your name, on my wall."></a></p>
 
 ### Where I've worked
 
-**Miniture**, Jun to Jul 2026<br>Tested a planned data warehouse, turned it down for being too slow, and shipped dashboards that run DuckDB in the browser with no backend queries.
-
-**SmartDelivered**, Apr to Jun 2026<br>Owned the Shopify and WooCommerce order pipeline, and built the scheduled checks that find and repair orders lost when webhooks fail.
-
-**Hey Hoku**, Jun to Dec 2025<br>Led the move from MongoDB to PostgreSQL, put AI jobs on worker queues, and built a router that switches AI provider when one goes down.
-
-**NetworkGeek**, Nov to Dec 2025<br>Built the whole mobile app, with encrypted video and live classes, and shipped it to both app stores for 3,000+ students.
+| Company | What I did |
+|:--|:--|
+| **Miniture**<br>Jun&nbsp;to&nbsp;Jul&nbsp;2026 | Built dashboards that run DuckDB in the browser, with no backend queries |
+| **SmartDelivered**<br>Apr&nbsp;to&nbsp;Jun&nbsp;2026 | Built the order sync that finds and repairs orders lost by failed webhooks |
+| **Hey Hoku**<br>Jun&nbsp;to&nbsp;Dec&nbsp;2025 | Led the move from MongoDB to PostgreSQL, and built failover between AI providers |
+| **NetworkGeek**<br>Nov&nbsp;to&nbsp;Dec&nbsp;2025 | Built the whole mobile app and shipped it to both app stores for 3,000+ students |
 
 The rest is in my **[resume](https://resume.deepanalve.dev)**.
 
@@ -50,4 +59,8 @@ The rest is in my **[resume](https://resume.deepanalve.dev)**.
 
 ### Contests
 
-2nd at Pragyaan CTF, 6th at Codevincii CTF, runner-up at SNUC Hacks, 27th in India at HP CodeWars, and an ICPC regional.
+- **2nd** at Pragyaan CTF
+- **6th** at Codevincii CTF
+- **Runner-up** at SNUC Hacks
+- **27th in India** at HP CodeWars
+- **Regional round** of ICPC
