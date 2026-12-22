@@ -24,19 +24,31 @@ I'm Deepan. I build backend systems, then I break things at CTFs.
 
 ### What I'm building
 
-<p><a href="https://www.sandboxlabs.app/"><img src="assets/main-sandboxlabs.webp" width="405" align="top" alt="SandboxLabs. Network labs in the browser, every router is a real VM."></a><a href="https://reelm.video/"><img src="assets/main-reelm.webp" width="405" align="top" alt="Reelm. Video hosting that never charges for bandwidth."></a></p>
+<table align="left"><tr><td width="405"><a href="https://www.sandboxlabs.app/"><img src="assets/main-sandboxlabs.webp" width="379" alt="SandboxLabs. Network labs in the browser, every router is a real VM."></a></td></tr><tr><td width="405">
 
-**[SandboxLabs](https://www.sandboxlabs.app/)**, main developer on the backend<br>`Go` `gRPC` `QEMU` `OVN` `Kubernetes`
+**Main developer on the backend**
 
-- Boots every router, switch and host in a lab as a real VM or container
-- Places each lab across servers over mutual-TLS gRPC, and wires it together with OVN
+- Boots every device as a real VM or container
+- Places labs across servers over mTLS gRPC
 - First production install is running
 
-**[Reelm](https://reelm.video/)**, my own video platform<br>`TypeScript` `Cloudflare Workers` `R2` `FFmpeg` `PostgreSQL`
+`Go` `gRPC` `QEMU` `OVN` `Kubernetes`
 
-- Uploads go straight to storage, and a durable queue turns them into adaptive streams
-- A signed token is checked at the edge, so no video passes through a metered CDN
+</td></tr></table>
+
+<table align="left"><tr><td width="405"><a href="https://reelm.video/"><img src="assets/main-reelm.webp" width="379" alt="Reelm. Video hosting that never charges for bandwidth."></a></td></tr><tr><td width="405">
+
+**My own video platform**
+
+- Queued jobs turn uploads into adaptive streams
+- Signed playback tokens, checked at the edge
 - The [player](https://github.com/deepan-alve/reelm-player) is open source
+
+`TypeScript` `Workers` `R2` `FFmpeg` `Postgres`
+
+</td></tr></table>
+
+<br clear="left">
 
 ### Smaller things I made
 
